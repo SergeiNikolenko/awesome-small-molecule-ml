@@ -155,11 +155,15 @@ A curated list of awesome papers, data sets, frameworks, packages, blogs, and ot
 <a id="frameworks"></a>
 ## Frameworks, Libraries, and Software Tools
 * [AutoDock Vina](https://autodock-vina.readthedocs.io/en/latest/index.html)
+* [Bento](https://github.com/LigandPro/Bento)
 * [BioPandas](http://rasbt.github.io/biopandas/)
 * [Chemprop](https://github.com/chemprop/chemprop)
 * [DeepChem](https://deepchem.io/) [[Tutorials](https://github.com/deepchem/deepchem/tree/master/examples/tutorials)]
+* [HEDGEHOG](https://github.com/LigandPro/hedgehog)
+* [Matcha](https://github.com/LigandPro/Matcha)
 * [Open Babel](http://openbabel.org/wiki/Main_Page)
 * [pdb-tools](http://www.bonvinlab.org/pdb-tools/)
+* [posecheck-fast](https://github.com/LigandPro/posecheck-fast)
 * [PyTorch Geometric](https://pytorch-geometric.readthedocs.io/en/latest/)
 * [rd_filters](https://github.com/PatWalters/rd_filters)
 * [Small-World Search](https://sw.docking.org/search.html)
